@@ -432,3 +432,29 @@ The application logs important events:
 3. **Automatic Cache Cleanup**: Background task runs every 10 seconds to remove expired entries, preventing memory leaks.
 
 4. **Type Safety**: Full TypeScript implementation with strict type checking enabled.
+
+## 🖼️ Screenshots
+- First time api hit
+  <img width="1162" height="387" alt="image" src="https://github.com/user-attachments/assets/45d71744-2130-4cc5-99f4-76f138967b9b" />
+
+- Second time api hit (will get cached data)
+  <img width="1162" height="387" alt="image" src="https://github.com/user-attachments/assets/68148863-fc5c-49ab-93b1-df0e1bd5252f" />
+
+- Cached status
+  <img width="1162" height="351" alt="image" src="https://github.com/user-attachments/assets/de6dc319-d473-4093-9bb0-28646161a48a" />
+
+- API health check
+  <img width="1157" height="288" alt="image" src="https://github.com/user-attachments/assets/6a6418f7-2452-4c34-aab8-0dc7438c4ba9" />
+
+- Clear cache
+  <img width="1156" height="274" alt="image" src="https://github.com/user-attachments/assets/f0ee586e-9ac4-4e1d-9aa4-1d29e39df468" />
+
+- API Rate limited
+  <img width="1167" height="304" alt="image" src="https://github.com/user-attachments/assets/72524442-7b0f-449c-a271-9ed3ec725773" />
+
+- Logs in terminal
+<img width="523" height="561" alt="image" src="https://github.com/user-attachments/assets/2e8bb2ae-6170-4dd9-bd12-3f4a63a7248c" />
+
+- Test suite for all the apis
+<img width="482" height="648" alt="image" src="https://github.com/user-attachments/assets/86a824c3-8059-4a07-8fdb-e5da4aab2ec2" />
+
